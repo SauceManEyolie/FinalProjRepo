@@ -1,4 +1,4 @@
-# where we're at 🧳
+# where we're at 
 
 hey, quick update on the trip packing planner so you can jump in.
 

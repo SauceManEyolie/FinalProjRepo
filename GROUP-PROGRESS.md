@@ -2,6 +2,9 @@
 
 hey, quick update on the trip packing planner so you can jump in.
 
+*important* -> Whoever sets up the MongoDB database, please send the connection string in the group chat. It can't go in the repo because it has the password in it (.gitignore automatically rejects it anyway but just letting everyone know).
+*To use it* -> copy .env.example, rename the ".env.example" to just ".env", and paste the string after MONGO_CONNECTION_STRING=. The app reads it from there there is also a default port number which is set to 3000 so you dont have to modify that, so keep the same format. Never commit .env.
+
 ## done
 - folder structure
 - `server.js`: express setup, connects to mongo, plugs in the routes

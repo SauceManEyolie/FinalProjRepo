@@ -25,7 +25,7 @@ don't push `.env` lol
 - [ ] mongo atlas db + connection string: ____
 - [ ] `api-helpers/open-meteo-weather-api.js`: ____
 - [ ] `api-helpers/packing-list-generator.js`: ____
-- [x ] views (the ejs pages): Wil - Drafted (12 dec) (not completed)
+- [x] views (the ejs pages): Wil - Drafted (12 dec) (not completed)
 - [x] `main-styles.css` (needs background-color, color, font-size, and a google font): Wil
 - [ ] deploy on render: ____
 - [ ] readme + youtube demo: ____

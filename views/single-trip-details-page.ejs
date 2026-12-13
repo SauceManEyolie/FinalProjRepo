@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><%= trip.city %> Trip</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/main-styles.css">
+</head>
+<body>
+  <nav>
+    <a href="/">Plan a Trip</a> |
+    <a href="/trips">My Trips</a>
+  </nav>
+
+  <h1><%= trip.city %></h1>
+  <p><strong>Traveler:</strong> <%= trip.travelerName %></p>
+  <p><strong>Dates:</strong> <%= trip.startDate %> to <%= trip.endDate %></p>
+
+  <h2>Weather Forecast</h2>
+  <ul>
+    <% trip.forecast.forEach(day => { %>
+      <li>
+        <%= day.date %>: <%= day.description %> (High: <%= day.highTemp %>°F, Low: <%= day.lowTemp %>°F, Rain: <%= day.chanceOfRain %>%)
+      </li>
+    <% }) %>
+  </ul>
+
+  <h2>Packing List</h2>
+  <ul>
+    <% trip.packingList.forEach(item => { %>
+      <li><%= item %></li>
+    <% }) %>
+  </ul>
+
+  <form action="/trips/<%= trip._id %>/delete" method="POST">
+    <button type="submit">Delete This Trip</button>
+  </form>
+</body>
+</html>

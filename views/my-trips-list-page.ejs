@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Trips</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles/main-styles.css">
+</head>
+<body>
+  <nav>
+    <a href="/">Plan a Trip</a> |
+    <a href="/trips">My Trips</a>
+  </nav>
+
+  <h1>My Saved Trips</h1>
+
+  <form action="/trips" method="GET">
+    <label for="travelerName">Filter by Name:</label>
+    <input type="text" id="travelerName" name="travelerName" value="<%= travelerName %>">
+    <button type="submit">Filter</button>
+    <a href="/trips">Show All</a>
+  </form>
+
+  <br>
+
+  <% if (trips.length === 0) { %>
+    <p>No trips found. <a href="/">Plan one now!</a></p>
+  <% } else { %>
+    <ul>
+      <% trips.forEach(trip => { %>
+        <li>
+          <strong><%= trip.city %></strong> (<%= trip.startDate %> to <%= trip.endDate %>) — <%= trip.travelerName %>
+          <a href="/trips/<%= trip._id %>">View Details</a>
+          <form action="/trips/<%= trip._id %>/delete" method="POST" style="display:inline;">
+            <button type="submit">Delete</button>
+          </form>
+        </li>
+      <% }) %>
+    </ul>
+  <% } %>
+</body>
+</html>

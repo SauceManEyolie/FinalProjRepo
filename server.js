@@ -33,6 +33,7 @@ async function startServer() {
     console.log("Connected to MongoDB");
     app.listen(PORT, () => {
       console.log(`Server running at http://localhost:${PORT}`);
+      console.log("Type exit to end server");
     });
   } catch (error) {
     console.error("Could not connect to MongoDB:", error.message);
@@ -40,4 +41,13 @@ async function startServer() {
   }
 }
 
+
+process.stdin.setEncoding("utf8");
+process.stdin.on("data", (input) => {
+  const command = input.trim().toLowerCase();
+  if (command === "exit") {
+    console.log("Stopping server...");
+    process.exit(0);
+  }
+});
 startServer();

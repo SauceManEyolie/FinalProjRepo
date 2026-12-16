@@ -1,6 +1,6 @@
-Submitted by: 
+Submitted by: Jonathan Solomon (jonsoloo)
 
-Group Members: Jonathan Solomon (jonsoloo), Wilber Rajo (wrajo), Eyoel Wolde (  )
+Group Members: Jonathan Solomon (jonsoloo), Wilber Rajo (wrajo), Eyoel Wolde (ewolde)
 
 App Description: Trip Packing Planner allows users to generate personalized packing lists based on their destination, travel dates, and expected weather conditions. Users can also save, retrieve, filter, and delete their trips.
 
